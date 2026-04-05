@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pradeepa | Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Segoe UI',sans-serif;
+  background:#0f172a;
+  color:#e2e8f0;
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 50px;
+  background:#020617;
+  z-index:1000;
+}
+
+nav h2{color:#3b82f6}
+
+nav ul{
+  display:flex;
+  list-style:none;
+}
+
+nav ul li{margin-left:25px}
+
+nav ul a{
+  color:#e2e8f0;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav ul a:hover{color:#3b82f6}
+
+/* SECTIONS */
+section{
+  padding:90px 60px 40px;
+}
+
+/* HOME */
+.home{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:40px;
+}
+
+.profile{
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  border:5px solid #3b82f6;
+  object-fit:cover;
+  box-shadow:0 0 20px rgba(59,130,246,0.5);
+}
+
+.home-text{max-width:550px}
+
+.home-text h1{
+  font-size:36px;
+  margin-bottom:8px;
+}
+
+.highlight{
+  color:#3b82f6;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 22px;
+  background:#3b82f6;
+  color:white;
+  border-radius:6px;
+  text-decoration:none;
+}
+
+/* SECTION TITLE */
+h2.section-title{
+  text-align:center;
+  margin-bottom:25px;
+  font-size:28px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+/* CARDS */
+.card{
+  background:#1e293b;
+  padding:18px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 12px #3b82f6;
+}
+
+.card h3{
+  color:#3b82f6;
+  margin-bottom:8px;
+}
+
+/* CONTACT */
+.contact p{margin:6px 0}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Pradeepa</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#internships">Internships</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+    
+  </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home">
+  <img src="https://media.licdn.com/dms/image/v2/D5603AQEcW1_uoITFUg/profile-displayphoto-scale_400_400/B56Z1TI.P.HMAg-/0/1775216356819?e=1776902400&v=beta&t=_MDpVBaHrdJCTISS6ZqFuN9CaKCHh6SS5SSd2QHzTEw" class="profile">
+
+  <div class="home-text">
+    <h1>Hi, I'm Pradeepa</h1>
+    <p class="highlight">Software Developer | AI Enthusiast</p>
+    <p>I am an Computer Science student with hands-on experience in web development and AI-based projects. Passionate about developing scalable applications and solving real-world problems. Seeking an opportunity to apply my skills, learn from industry professionals, and contribute to impactful software solutions.</p>
+    <a href="S.Pradeepa(resume).pdf" download class="btn">Download Resume</a>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>🎓 B.E Computer Science</h3>
+      <p>Knowledge Institute of Technology</p>
+      <p>2023 – 2027</p>
+      <p>CGPA: 8.24</p>
+    </div>
+
+    <div class="card">
+      <h3>🏫 Higher Secondary</h3>
+      <p>Math-Bio</p>
+      <p>2022 – 2023</p>
+      <p>87.33%</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Food Waste Management</h3>
+      <p>✔ Developed a web-based platform connecting food donors with NGOs</p>
+<p>✔ Enabled posting of food availability and managing requests</p>
+<p>✔ Implemented real-time coordination between users</p>
+<p>✔ Focused on reducing food wastage and improving efficiency</p>
+<p>✔ Designed for better usability and smooth communication</p>
+    </div>
+
+    <div class="card">
+      <h3>Smart Pet Feeder</h3>
+      <p>✔ Designed an automated pet feeding system using sensors and timers</p>
+<p>✔ Enabled scheduled food dispensing for pets</p>
+<p>✔ Reduced manual effort for pet owners</p>
+<p>✔ Ensured accurate and timely feeding mechanism</p>
+<p>✔ Focused on reliability and real-time operation</p>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio</h3>
+      <p>✔ Developed a responsive personal portfolio website</p>
+<p>✔ Showcased projects, skills, and achievements effectively</p>
+<p>✔ Designed a modern and user-friendly interface</p>
+<p>✔ Implemented smooth navigation and structured layout</p>
+<p>✔ Enhanced visual appeal with clean UI design</p>
+    </div>
+
+  </div>
+</section>
+<!--INTERNSHIPS-->
+<section id = "internships">
+<h2 class="section-title">Internships</h2>
+<div class="card">
+  <h3>BrainOvision - Full Stack Web Development Internship</h3>
+<p>
+✔ Built dynamic and responsive web applications.<br>
+✔ Worked on both frontend and backend development.<br>
+✔ Designed user interfaces and handled data processing.<br>
+✔ Gained experience in complete project development lifecycle.
+</p>
+</div>
+<div class="card">
+ <h3>Codsoft-UI/UX Design Internship</h3>
+<p>
+✔ Designed user-friendly and visually appealing interfaces.<br>
+✔ Created wireframes and improved user experience.<br>
+✔ Focused on layout, color, and usability principles.<br>
+✔ Enhanced overall application design quality.
+</p>
+</div>
+<div class="card">
+ <h3>i18nSolutions-Gen AI Internship</h3>
+<p>
+✔ Developed a mental health chatbot using Generative AI concepts.<br>
+✔ Designed conversational flow for better user interaction.<br>
+✔ Implemented basic NLP techniques for response generation.<br>
+✔ Improved user engagement and support experience.
+</p>
+</div>
+<div class="card">
+ <h3>Oasis Infobyte-Web Development Internship</h3>
+<p>
+✔ Developed responsive web pages using modern web technologies.<br>
+✔ Improved website performance and layout structure.<br>
+✔ Implemented interactive UI elements.<br>
+✔ Gained practical experience in frontend development.
+</p>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <h2 class="section-title">Achievements & Certifications</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>🏆 Achievements</h3>
+<p>
+🥇 Secured 2nd place in Hackathon demonstrating problem-solving skills.<br>
+🎤 Won Technical Talk event showcasing communication and presentation ability.<br>
+📄 Presented research papers in 7+ technical symposiums.<br>
+💻 Participated in 4+ hackathons gaining real-world development experience.<br>
+🚀 Actively engaged in technical events to enhance practical knowledge.<br>
+🧠 Demonstrated strong analytical and problem-solving abilities.
+</p>
+    </div>
+
+    <div class="card">
+      <h3>📜 Certifications</h3>
+<p>
+☁️ AWS Certification – Gained knowledge in Machine Learning concepts<br>
+🔐 Cisco Certification – Learned Cybersecurity fundamentals and best practices<br>
+🗄️ Oracle Certification – Acquired skills in Database Management Systems<br>
+🤖 Generative AI – Explored AI models and real-world applications<br>
+💻 Java Programming – Built strong foundation in object-oriented programming<br>
+🌐 Web Development – Developed skills in HTML, CSS, and JavaScript<br>
+🚀 Continuously upskilling through certifications in emerging technologies
+</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="card">
+  <div class="contact-box">
+    <p>📧 spradeepa2976@gmail.com</p>
+    <p>📱 8012608287</p>
+    <p>💻 <a href="https://github.com/PradeepaS29" target="_blank">GitHub</a></p>
+    <p>🔗 <a href="https://www.linkedin.com/in/pradeepa-s-10ab2a321/" target="_blank">LinkedIn</a></p>
+  </div>
+</section>
+  </div>
+</section>
+
+</body>
+</html>
